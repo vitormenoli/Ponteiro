@@ -1,5 +1,8 @@
 # PONTEIRO
 
+**Página de lançamento:** https://vitormenoli.github.io/Ponteiro/lancamento
+**Jogar agora:** https://vitormenoli.github.io/Ponteiro/
+
 Jogo de um toque para navegador. Um ponteiro gira em um anel: toque quando ele estiver na zona brilhante. Cada acerto inverte o giro e acelera. Errou, acabou.
 
 ## Como jogar

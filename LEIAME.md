@@ -14,11 +14,11 @@ Sem dependências, sem backend, sem build. Basta enviar a pasta inteira para qua
 
 ## Onde está publicado
 
-- Repositório: https://github.com/vitormenoli/Ponteiro (cada envio ao branch `main` atualiza os sites)
-- GitHub Pages (link principal): https://vitormenoli.github.io/Ponteiro/ · lançamento em `/lancamento`
-- Vercel (cópia): https://ponteiro-theta.vercel.app/
+- Repositório: https://github.com/vitormenoli/Ponteiro (cada envio ao branch `main` atualiza o site)
+- Jogo (GitHub Pages): https://vitormenoli.github.io/Ponteiro/
+- Página de lançamento: https://vitormenoli.github.io/Ponteiro/lancamento
 
-A imagem de prévia (`og:image`) e o `og:url` em `index.html` e `lancamento.html` apontam para o endereço do GitHub Pages. Se o link principal mudar, troque esses endereços e o link em `ANUNCIO.md`.
+A imagem de prévia (`og:image`) e o `og:url` em `index.html` e `lancamento.html` apontam para o endereço do GitHub Pages. Se o endereço do site mudar, troque esses endereços e os links em `ANUNCIO.md` e `README.md`.
 
 Em `game.js`, `CFG.SHARE_URL` está vazio de propósito: o texto de "Copiar resultado" usa o endereço da página em que a pessoa está jogando.
 
