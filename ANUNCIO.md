@@ -1,6 +1,7 @@
 # Anúncio · PONTEIRO
 
-Troque `[LINK]` pelo endereço do jogo depois de publicar.
+Link do jogo: https://vitormenoli.github.io/Ponteiro/
+Página de lançamento: https://vitormenoli.github.io/Ponteiro/lancamento
 
 ## Versão curta (post, story ou comunidade)
 
@@ -10,7 +11,7 @@ Um ponteiro gira. Toque quando ele estiver na zona brilhante. Cada acerto invert
 
 🎯 Desafio do Dia: a mesma sequência pra todo mundo. Jogue, toque em "Copiar resultado" e cole seu placar aqui nos comentários. [Opcional: Amanhã eu mostro o maior recorde no canal.]
 
-▶️ Jogue grátis, no celular ou no PC: [LINK]
+▶️ Jogue grátis, no celular ou no PC: https://vitormenoli.github.io/Ponteiro/
 
 ## Versão ultracurta (legenda de Shorts/Reels/TikTok)
 

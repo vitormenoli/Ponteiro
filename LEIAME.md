@@ -12,10 +12,15 @@
 
 Sem dependências, sem backend, sem build. Basta enviar a pasta inteira para qualquer hospedagem estática.
 
-## Depois de publicar (2 ajustes opcionais)
+## Onde está publicado
 
-1. Em `index.html` e `lancamento.html`, troque `content="og-image.png"` pelo endereço completo da imagem (ex.: `https://seu-site/og-image.png`). Algumas redes só mostram a prévia com o endereço completo.
-2. Em `game.js`, `CFG.SHARE_URL` pode receber o link do jogo. Se ficar vazio, o texto de "Copiar resultado" usa o endereço atual da página.
+- Repositório: https://github.com/vitormenoli/Ponteiro (cada envio ao branch `main` atualiza os sites)
+- GitHub Pages (link principal): https://vitormenoli.github.io/Ponteiro/ · lançamento em `/lancamento`
+- Vercel (cópia): https://ponteiro-theta.vercel.app/
+
+A imagem de prévia (`og:image`) e o `og:url` em `index.html` e `lancamento.html` apontam para o endereço do GitHub Pages. Se o link principal mudar, troque esses endereços e o link em `ANUNCIO.md`.
+
+Em `game.js`, `CFG.SHARE_URL` está vazio de propósito: o texto de "Copiar resultado" usa o endereço da página em que a pessoa está jogando.
 
 ## Balanceamento
 
