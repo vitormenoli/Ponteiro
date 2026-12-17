@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0b1020">
+  <title>PONTEIRO · Toque na hora certa</title>
+  <meta name="description" content="Um ponteiro gira. Toque quando ele estiver na zona brilhante. Errou, acabou. Jogo grátis no navegador, no celular ou no PC.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="PONTEIRO · Toque na hora certa">
+  <meta property="og:description" content="Um ponteiro gira. Toque na zona brilhante. Errou, acabou. Qual é o seu recorde?">
+  <meta property="og:image" content="og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main id="app">
+    <canvas id="game" role="img" aria-label="Anel do jogo PONTEIRO"></canvas>
+
+    <!-- HUD (não interativo) -->
+    <div id="hud" class="hud hidden" aria-hidden="true">
+      <div class="hud-best"><span id="hudBestLabel">RECORDE</span> <strong id="hudBest">0</strong></div>
+      <div class="hud-mode" id="hudMode">LIVRE</div>
+    </div>
+
+    <!-- Tela inicial -->
+    <section id="menu" class="screen" aria-label="Tela inicial">
+      <div class="menu-top">
+        <button class="icon-btn" id="btnSound" aria-label="Som ligado" aria-pressed="true" title="Som (M)">🔊</button>
+        <button class="icon-btn" id="btnMotion" aria-label="Movimento reduzido desligado" aria-pressed="false" title="Movimento reduzido">🌀</button>
+      </div>
+      <h1 class="logo">PONTEIRO</h1>
+      <p class="tagline">Toque na hora certa.</p>
+      <ol class="howto" aria-label="Como jogar">
+        <li>Toque quando o ponteiro estiver na <b class="c-zone">zona</b>.</li>
+        <li>Cada acerto <b>inverte</b> e <b>acelera</b>.</li>
+        <li>Errou, acabou.</li>
+      </ol>
+      <div class="records">
+        <div><span>RECORDE LIVRE</span><strong id="menuBest">0</strong></div>
+        <div><span>DESAFIO DE HOJE</span><strong id="menuDaily">0</strong></div>
+      </div>
+      <div class="menu-actions">
+        <button class="btn btn-primary" id="btnPlay">JOGAR</button>
+        <button class="btn btn-gold" id="btnDaily">DESAFIO DO DIA <small id="dailyDate"></small></button>
+      </div>
+      <p class="legend">
+        <span><i class="sw sw-zone"></i>zona: toque</span>
+        <span><i class="sw sw-gold">★</i>dourada: +5 (opcional)</span>
+        <span><i class="sw sw-fake">✕</i>falsa: não toque</span>
+      </p>
+      <p class="hint">PC: clique, Espaço ou Enter · Celular: toque em qualquer lugar</p>
+      <p class="storage-warn hidden" id="storageWarn">Seu navegador bloqueou o armazenamento: o recorde não será salvo depois de fechar a página.</p>
+    </section>
+
+    <!-- Pausa -->
+    <section id="pause" class="screen screen-dim hidden" aria-label="Pausado">
+      <h2>PAUSADO</h2>
+      <p>Toque ou aperte Espaço para continuar</p>
+    </section>
+
+    <!-- Derrota -->
+    <section id="over" class="screen screen-dim hidden" aria-label="Fim de jogo" aria-live="polite">
+      <div class="over-top">
+        <p class="reason" id="overReason">Errou!</p>
+        <p class="newbest hidden" id="overNewBest">NOVO RECORDE!</p>
+        <p class="final"><strong id="overScore">0</strong><span>pontos</span></p>
+        <p class="stats" id="overStats">0 acertos · 0 perfeitos</p>
+        <p class="stats" id="overBest">Recorde: 0</p>
+        <div class="over-small">
+          <button class="btn btn-ghost" id="btnCopy">COPIAR RESULTADO</button>
+          <button class="btn btn-ghost" id="btnMenu">MENU</button>
+        </div>
+        <p class="copy-msg" id="copyMsg" role="status"></p>
+        <textarea id="shareFallback" class="hidden" readonly aria-label="Resultado para copiar"></textarea>
+      </div>
+      <button class="retry" id="btnRetry">JOGAR DE NOVO<small>toque aqui · Espaço · Enter</small></button>
+    </section>
+  </main>
+  <script src="game.js"></script>
+</body>
+</html>
